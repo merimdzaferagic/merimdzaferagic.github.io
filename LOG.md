@@ -1,4 +1,17 @@
 # Activity Log
+
+## 2026-11-25 — Verified publication refresh
+
+- Published three verified 2026 records to [Research](https://merimdzaferagic.github.io/research.html) and [BibTeX](https://merimdzaferagic.github.io/publications.bib): Khanal et al.'s [TMLR paper](https://jmlr.org/tmlr/papers/bib/dMlzHYA13f.bib), and Tariq et al.'s [energy–latency](https://arxiv.org/abs/2608.02082) and [energy-consumption](https://arxiv.org/abs/2605.11899) papers, both labelled preprints. Used the journal citation for msData rather than publishing the separately indexed arXiv version as another work.
+- Added the official ICML proceedings details for UB-SMoE and a link for CATS; corrected the AI4NextG (NeurIPS 2025) and ICC Workshops (2025) labels.
+- [Commit 9f6ae7c](https://github.com/merimdzaferagic/merimdzaferagic.github.io/commit/9f6ae7c7d54b361723d7f6575a119ad3977e8d4a): two files only. Public responses matched the verified GitHub artifacts byte-for-byte. Updated existing Drive counterparts to keep both copies aligned without changing sync settings.
+- Google Scholar blocked direct and cloud-browser access; do not treat this as a full Scholar reconciliation. The public Trinity listing for the 2027 CCNC XR paper is not proceedings evidence; no upgrade of the older submitted XR entry was made without a confirmed relationship and publication status. [Plane work item](https://app.plane.so/merim-agent/browse/MERIMDZAFE-2).
+
+## 2026-11-25 — Academic website maintenance audit
+
+- Verified the seven public pages, shared stylesheet, bibliography and portrait against GitHub main 97e26c5 and the successful Pages run. Documented page locations, publication and BibTeX formats, accessibility checks, and deployment/sync verification in the [Drive guide](https://drive.google.com/file/d/1l_GApewDPvhf647UDKTlh2rRsXkjNyYC/view) and [Plane project](https://app.plane.so/merim-agent/projects/565f2f0f-d7a7-42fe-b43a-e623663bc896/pages/bf5f38cf-d1e5-43e9-aa53-5a25be8179e6).
+- No website, GitHub source, deployment or sharing changes. No public facts were silently corrected.
+
 ## 2026-10-28 — Context-file audit and de-duplication
 
 - Shortened project instructions to retain only local constraints; removed repeated root guidance.
