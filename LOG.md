@@ -1,5 +1,13 @@
 # Activity Log
 
+## 2026-11-26 — Lab philosophy v2 for review
+
+- **26 November: Lab philosophy v2 ready for Merim’s review.** [Private Markdown draft](https://drive.google.com/file/d/1ZtediPGGl1WEHVWdXZX2bKN5ViUbi4hj/view) in `projects/_drafts/merimdzaferagic.github.io/`; [Plane](https://app.plane.so/merim-agent/browse/MERIMDZAFE-3). Incorporated Merim’s EPFL mentoring and research-writing references. Proposed placement remains below the Research title; no public or mirrored website source change. Verify sync before any approved implementation.
+
+## 2026-11-26 — Lab philosophy review draft
+
+- **26 November: Lab philosophy draft ready for Merim’s review.** [Private Markdown draft](https://drive.google.com/file/d/1ZtediPGGl1WEHVWdXZX2bKN5ViUbi4hj/view) under `projects/_drafts/merimdzaferagic.github.io/`; [Plane](https://app.plane.so/merim-agent/browse/MERIMDZAFE-3). Proposed placement below the Research title, before research outputs. The EPFL reference had not yet been supplied at this point. No public or mirrored website source change; verify the live sync before implementation after approval.
+
 ## 2026-11-25 — Verified publication refresh
 
 - Published three verified 2026 records to [Research](https://merimdzaferagic.github.io/research.html) and [BibTeX](https://merimdzaferagic.github.io/publications.bib): Khanal et al.'s [TMLR paper](https://jmlr.org/tmlr/papers/bib/dMlzHYA13f.bib), and Tariq et al.'s [energy–latency](https://arxiv.org/abs/2608.02082) and [energy-consumption](https://arxiv.org/abs/2605.11899) papers, both labelled preprints. Used the journal citation for msData rather than publishing the separately indexed arXiv version as another work.
