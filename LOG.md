@@ -1,5 +1,9 @@
 # Activity Log
 
+## 2026-11-26 — Lab philosophy review moved to private ChatGPT Pages
+
+- The [private Lab Philosophy Page](https://chatgpt.com/space/page_d0e22cd9b96881919b3960f883b4ea16) is where v2 is reviewed; feedback goes on that Page or in [Draft Review](https://chatgpt.com/space/page_e312f806593081919114c46f0a63b225). Public and mirrored website source unchanged.
+
 ## 2026-11-26 — Lab philosophy v2 for review
 
 - **26 November: Lab philosophy v2 ready for Merim’s review.** [Private Markdown draft](https://drive.google.com/file/d/1ZtediPGGl1WEHVWdXZX2bKN5ViUbi4hj/view) in `projects/_drafts/merimdzaferagic.github.io/`; [Plane](https://app.plane.so/merim-agent/browse/MERIMDZAFE-3). Incorporated Merim’s EPFL mentoring and research-writing references. Proposed placement remains below the Research title; no public or mirrored website source change. Verify sync before any approved implementation.

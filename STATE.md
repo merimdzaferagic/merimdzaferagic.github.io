@@ -16,7 +16,7 @@ The latest publication refresh is live: the public Research page and BibTeX matc
 - Added the official ICML proceedings details for UB-SMoE and a link for CATS; corrected the AI4NextG (NeurIPS 2025) and ICC Workshops (2025) labels.
 - Google Scholar blocked direct and cloud-browser access; do not treat this as a full Scholar reconciliation. The public Trinity listing for the 2027 CCNC XR paper is not proceedings evidence; no upgrade of the older submitted XR entry was made without a confirmed relationship and publication status. [Plane work item](https://app.plane.so/merim-agent/browse/MERIMDZAFE-2).
 
-- **26 November: Lab philosophy v2 ready for Merim’s review.** [Private Markdown draft](https://drive.google.com/file/d/1ZtediPGGl1WEHVWdXZX2bKN5ViUbi4hj/view) in `projects/_drafts/merimdzaferagic.github.io/`; [Plane](https://app.plane.so/merim-agent/browse/MERIMDZAFE-3). Incorporated Merim’s EPFL mentoring and research-writing references. Proposed placement remains below the Research title; no public or mirrored website source change. Verify sync before any approved implementation.
+- **26 November: Lab philosophy v2 ready for Merim’s review.** [Private ChatGPT draft](https://chatgpt.com/space/page_d0e22cd9b96881919b3960f883b4ea16); [Draft Review](https://chatgpt.com/space/page_e312f806593081919114c46f0a63b225); [Plane](https://app.plane.so/merim-agent/browse/MERIMDZAFE-3). Incorporated Merim’s EPFL mentoring and research-writing references. Proposed placement remains below the Research title; no public or mirrored website source change. Verify sync before any approved implementation.
 
 ## Current Objectives
 
